@@ -1,0 +1,28 @@
+# Python virtual environments
+.venv/
+.venv-*/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# VSCode
+.vscode/
+
+# Build files
+build/
+dist/
+*.spec
+
+# Environment variables
+.env
+.env.*
